@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<title>Pricing</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <a class="logo" href="#"><i><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg></i>Planly</a>
+  <ul class="links" id="links">
+    <li><a href="#">Home</a></li>
+    <li><a href="#">About</a></li>
+    <li><a href="#" class="on">Pricing</a></li>
+    <li><a href="#">Contact</a></li>
+  </ul>
+  <div class="act">
+    <button class="ib" id="theme" aria-label="Switch light or dark mode">
+      <svg id="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      <svg id="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+    <button class="login">Login</button>
+    <button class="ib" id="burger" aria-label="Open menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</nav>
+
+<div class="wrap">
+  <header>
+    <h1>Simple plans that <span>grow with you</span></h1>
+    <p class="sub">Choose monthly or yearly billing and switch any time. <span class="save">Save 20%</span></p>
+    <div class="tg"><button id="m" class="on">Monthly</button><button id="y">Yearly</button></div>
+  </header>
+
+  <div class="grid">
+    <div class="c">
+      <p class="nm">Starter</p><p class="ds">For trying things out</p>
+      <div class="pr"><span class="cur">$</span><span class="am" data-m="12" data-y="10">12</span><span class="pm">/ month</span><span class="old" data-o="12"></span></div>
+      <ul class="ft"><li>3 projects</li><li>Basic analytics</li><li class="no">Team members</li><li class="no">Priority support</li></ul>
+      <button class="bt">Choose Starter</button>
+    </div>
+
+    <div class="c f">
+      <span class="tag">★ Popular</span>
+      <p class="nm">Pro</p><p class="ds">For growing teams</p>
+      <div class="pr"><span class="cur">$</span><span class="am" data-m="29" data-y="23">29</span><span class="pm">/ month</span><span class="old" data-o="29"></span></div>
+      <ul class="ft"><li>Unlimited projects</li><li>Advanced analytics</li><li>Up to 10 team members</li><li>Priority support</li></ul>
+      <button class="bt">Choose Pro</button>
+    </div>
+
+    <div class="c">
+      <span class="tag">★ Best value</span>
+      <p class="nm">Business</p><p class="ds">For larger companies</p>
+      <div class="pr"><span class="cur">$</span><span class="am" data-m="59" data-y="47">59</span><span class="pm">/ month</span><span class="old" data-o="59"></span></div>
+      <ul class="ft"><li>Unlimited projects</li><li>Advanced analytics</li><li>Unlimited team members</li><li>Priority support</li></ul>
+      <button class="bt">Choose Business</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
